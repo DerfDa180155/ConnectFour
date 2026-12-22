@@ -1,5 +1,6 @@
 import pygame
 
+import ConnectFour
 
 class main:
     def __init__(self):
@@ -17,6 +18,8 @@ class main:
 
         self.clock = pygame.time.Clock()
         self.running = True
+
+        self.connectfour = ConnectFour.ConnectFour()
 
         self.run()
 
