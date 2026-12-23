@@ -9,7 +9,11 @@ class ConnectFour:
         self.board = self.generateBoard()
 
     def generateBoard(self):
-        board = []
-
+        board = [["", "", "", "", "", "", ""],
+                 ["", "", "", "", "", "", ""],
+                 ["", "", "", "", "", "", ""],
+                 ["", "", "", "", "", "", ""],
+                 ["", "", "", "", "", "", ""],
+                 ["", "", "", "", "", "", ""]]
 
         return board
