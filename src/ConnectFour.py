@@ -30,3 +30,10 @@ class ConnectFour:
 
         return True
 
+    def update(self):
+        for x in range(len(self.board[0])):
+            for y in range(len(self.board)-1, -1, -1):
+                if self.board[y][x] != "" and y > 5:
+                    if self.board[y-1][x] == "":
+                        self.board[y-1][x] = self.board[y][x]
+                        self.board[y][x] = ""
