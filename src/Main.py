@@ -37,10 +37,26 @@ class main:
 
             self.screen.fill((50, 50, 50))
 
+            self.drawBoard(200, 200, 1100, 1100)
+
+
 
 
             pygame.display.flip()
             self.clock.tick(60)
+
+
+    def drawBoard(self, x, y, width, height):
+        for i in range(len(self.connectfour.board)):
+            for j in range(len(self.connectfour.board[0])):
+                match self.connectfour.board[i][j]:
+                    case "":
+                        pass
+                    case "r":
+                        pass
+                    case "y":
+                        pass
+
 
 if __name__ == "__main__":
     main()
