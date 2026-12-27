@@ -37,7 +37,7 @@ class main:
 
             self.screen.fill((50, 50, 50))
 
-            self.drawBoard(200, 200, 1100, 1100)
+            self.drawBoard(200, 200, 1100)
 
 
 
@@ -46,12 +46,13 @@ class main:
             self.clock.tick(60)
 
 
-    def drawBoard(self, x, y, width, height):
+    def drawBoard(self, x, y, boardSize):
+        size = boardSize / len(self.connectfour.board)
         for i in range(len(self.connectfour.board)):
             for j in range(len(self.connectfour.board[0])):
                 match self.connectfour.board[i][j]:
                     case "":
-                        pass
+                        pygame.draw.circle(self.screen, (150, 150, 150), (j * size + size/2 + x, i * size + size/2 + y), size/3)
                     case "r":
                         pass
                     case "y":
