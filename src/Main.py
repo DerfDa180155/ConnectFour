@@ -54,9 +54,9 @@ class main:
                     case "":
                         pygame.draw.circle(self.screen, (150, 150, 150), (j * size + size/2 + x, i * size + size/2 + y), size/3)
                     case "r":
-                        pass
+                        pygame.draw.circle(self.screen, (200, 0, 0), (j * size + size/2 + x, i * size + size/2 + y), size/3)
                     case "y":
-                        pass
+                        pygame.draw.circle(self.screen, (200, 200, 0), (j * size + size/2 + x, i * size + size/2 + y), size/3)
 
 
 if __name__ == "__main__":
