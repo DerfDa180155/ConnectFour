@@ -37,7 +37,7 @@ class main:
 
             self.screen.fill((50, 50, 50))
 
-            self.drawBoard(200, 200, 1100)
+            buttons = self.drawBoard(200, 200, 1100)
 
 
 
@@ -47,16 +47,24 @@ class main:
 
 
     def drawBoard(self, x, y, boardSize):
+        buttons = []
         size = boardSize / len(self.connectfour.board)
         for i in range(len(self.connectfour.board)):
             for j in range(len(self.connectfour.board[0])):
+                posX = j * size + size / 2 + x
+                posY = i * size + size / 2 + y
                 match self.connectfour.board[i][j]:
                     case "":
-                        pygame.draw.circle(self.screen, (150, 150, 150), (j * size + size/2 + x, i * size + size/2 + y), size/3)
+                        pygame.draw.circle(self.screen, (150, 150, 150), (posX, posY), size/3)
                     case "r":
-                        pygame.draw.circle(self.screen, (200, 0, 0), (j * size + size/2 + x, i * size + size/2 + y), size/3)
+                        pygame.draw.circle(self.screen, (200, 0, 0), (posX, posY), size/3)
                     case "y":
-                        pygame.draw.circle(self.screen, (200, 200, 0), (j * size + size/2 + x, i * size + size/2 + y), size/3)
+                        pygame.draw.circle(self.screen, (200, 200, 0), (posX, posY), size/3)
+
+                if i == 0:
+                    buttons.append((posX, posY))
+
+        return buttons
 
 
 if __name__ == "__main__":
