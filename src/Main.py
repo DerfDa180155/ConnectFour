@@ -1,6 +1,7 @@
 import pygame
 
 import ConnectFour
+import Button
 
 class main:
     def __init__(self):
