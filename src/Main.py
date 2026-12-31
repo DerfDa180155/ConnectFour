@@ -40,7 +40,12 @@ class main:
 
             buttons = self.drawBoard(200, 200, 1100)
 
+            boardButtons = []
 
+            counter = 0
+            for locations in buttons:
+                boardButtons.append(Button.Button(self.screen, locations[0], locations[1], 10, 10, (255,255,255), str(counter)))
+                counter += 1
 
 
             pygame.display.flip()
