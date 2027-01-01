@@ -47,6 +47,11 @@ class main:
                 boardButtons.append(Button.Button(self.screen, locations[0], locations[1], 10, 10, (255,255,255), str(counter)))
                 counter += 1
 
+            for button in boardButtons:
+                button.draw()
+                if button.clicked(0, 0, [0]):
+                    print(button.onClick)
+
 
             pygame.display.flip()
             self.clock.tick(60)
